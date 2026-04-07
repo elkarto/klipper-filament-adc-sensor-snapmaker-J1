@@ -1,3 +1,4 @@
+```
 [filament_adc_sensor left_filament_sensor]
 adc_pin: PA4
 extruder: extruder
@@ -8,7 +9,9 @@ threshold_ratio: 0.5       # ADC must change at least 50% of the expected value
 pause_on_runout: True
 runout_gcode:
     M117 Runout left filament
+```
 
+```
 [filament_adc_sensor right_filament_sensor]
 adc_pin: PA0
 extruder: extruder1
@@ -19,3 +22,4 @@ threshold_ratio: 0.5       # ADC must change at least 50% of the expected value
 pause_on_runout: True
 runout_gcode:
     M117 Runout right filament
+```
